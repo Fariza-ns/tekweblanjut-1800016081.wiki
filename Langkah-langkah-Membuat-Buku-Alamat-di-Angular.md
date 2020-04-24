@@ -15,7 +15,7 @@ Setelah muncul perintah ini, kemudian buka browser ketikkan **localhot:4200**
 
 ![image](https://user-images.githubusercontent.com/62318343/80174304-75b19500-861c-11ea-9ae4-738a16313cf6.png)
 
-Langkah 2 :
+**Langkah 2 :**
 Project ini menggunakan Material Desain sebagai framework UI. Material Desain (MD) merupakan framework UI yang dibangun oleh Google untuk memudahkan pengembang membuat desain UI. Pengembang tidak perlu lagi membuat CSS untuk membuat aspek-aspek dasar UI seperti Button, Card, Navbar, Dialog, dll. ketikkan perintah ng add @angular/material untuk mengunduh MD. Lalu pilih desain yang sesuai keinginan 
 
 ![image](https://user-images.githubusercontent.com/62318343/80174329-882bce80-861c-11ea-9b1a-ef4f5a754d1d.png)
