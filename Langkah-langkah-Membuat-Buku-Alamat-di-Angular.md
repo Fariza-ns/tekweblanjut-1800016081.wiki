@@ -7,7 +7,7 @@ Tunggu sampai packagenya terunduh semua.
 
 ![image](https://user-images.githubusercontent.com/62318343/80174235-3c792500-861c-11ea-93f6-8674defe14ef.png)
 
-Lalu aktifkan  Angular dengan perintah **ng serve. **
+Lalu aktifkan  Angular dengan perintah **ng serve**
 
 ![image](https://user-images.githubusercontent.com/62318343/80174279-616d9800-861c-11ea-927d-4b2ee70d6f85.png)
 
@@ -54,7 +54,7 @@ Membuat  Card Daftar alamat.  Memasukkan komponen Card, List, dan Icon kedalam a
 
 ![image](https://user-images.githubusercontent.com/62318343/80174557-25870280-861d-11ea-9188-c42bb37c17bf.png)
 
-Membuat desain card pada **app.component.html.** Gambar pada matListAvatar berada pada folder src/assets. 
+Membuat desain card pada **app.component.html** Gambar pada matListAvatar berada pada folder src/assets. 
 
 ![image](https://user-images.githubusercontent.com/62318343/80174571-3768a580-861d-11ea-9e00-59603f891cc7.png)
 
